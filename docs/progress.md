@@ -50,10 +50,10 @@ Houd je voortgang bij door elke DevOps fase. **Bewerk dit bestand om je status b
 - [x] Mijn fork lokaal gekloond en de site werkend gekregen (`pnpm dev`)
 - [x] Mijn eerste feature branch aangemaakt (`feat/personaliseer-tracker`)
 - [x] **Deze voortgangstracker bewerkt** met mijn persoonlijke informatie
-- [ ] Mijn eerste commit gemaakt met een goede commit message
-- [ ] Mijn branch gepusht naar GitHub
-- [ ] Mijn eerste Pull Request aangemaakt en gemerged
-- [ ] Geverifieerd dat mijn wijzigingen live zijn op mijn main branch
+- [x] Mijn eerste commit gemaakt met een goede commit message
+- [x] Mijn branch gepusht naar GitHub
+- [] Mijn eerste Pull Request aangemaakt en gemerged
+- [] Geverifieerd dat mijn wijzigingen live zijn op mijn main branch
 
 
 **Tijdstempel Voltooid:** `[Voeg toe wanneer klaar]`
